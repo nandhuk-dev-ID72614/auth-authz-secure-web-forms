@@ -9,9 +9,9 @@ IT Team Elective, Vistula University. Basic track (grade 3.0), recorded technica
 | Abhinav Vinod | 73352 | Slides 5-8: authorization models, form attacks, secure request flow, summary |
 
 ## Submission links
-- GitHub repository: <ADD URL>
-- YouTube recording (unlisted): <ADD URL>
-- PowerPoint presentation: <ADD URL to Auth_AuthZ_Secure_Web_Forms.pptx in this repo>
+- GitHub repository: https://github.com/nandhuk-dev-ID72614/auth-authz-secure-web-forms
+- YouTube recording (unlisted): https://youtu.be/gmgg78WmggE?si=Y5LVxcdJ31sBURt2
+- PowerPoint presentation: https://github.com/nandhuk-dev-ID72614/auth-authz-secure-web-forms/blob/main/Auth_AuthZ_Secure_Web_Forms.pptx
 
 ## Contents
 1. Authentication vs authorization vs secure forms
